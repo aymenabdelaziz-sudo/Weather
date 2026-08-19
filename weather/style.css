@@ -1,0 +1,129 @@
+input{
+    --placeholder-color : transparent ;
+
+}
+input:focus::placeholder{
+    color: transparent;
+}
+input::placeholder{
+    color : var(--placeholder-color) ;
+    transition: color .5s linear;
+}
+body{
+    display:flex;
+    justify-content: center;
+    
+    min-height: 100dvh;
+    overflow: hidden;
+    background-color: orangered;
+    transition: background-color 5s linear;
+}
+
+@font-face{
+    src:url("big-bubble.regular.ttf") ;
+    font-family: bubble;
+}
+
+
+.container{
+    color: black;
+    display: flex;
+    flex-direction: column;
+    font-family: bubble;
+    margin-top: 100px;
+}
+
+
+#city{
+    font-size: 30px;
+}
+
+#temp{
+    font-size: 50px;
+}
+
+#status{
+    font-size: 35px;
+}
+
+.info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#pannel{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-10%);
+    border: none;
+    border-radius: 25px;
+    background-color: inherit;
+    
+    text-align: center;
+    color: black;
+    font-family: inherit;
+    padding: 8px 10px ;
+    outline: none;
+    display: none;
+    transition: box-shadow .5s linear;
+  
+}
+
+#box{
+    width: 31px;
+    height: 31px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 5px black;
+      display: flex;
+    align-items: center;   
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-10%);
+    cursor: pointer;
+    opacity: 1;
+    transition: 
+                width 1s linear;
+    
+   
+}
+
+
+
+#icon.opc{
+    opacity: 0;
+   
+}
+
+
+#icon{
+    opacity: 1;
+    transition: opacity 1.5s linear;
+            
+}
+
+#city , #temp , #status{
+    transition: color .2s linear ;
+}
+
+img{
+    width: 30px;
+    height: 30px;
+}
+
+.contact{
+ display: block;
+ margin: auto;
+ margin-top:  250px;
+
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
